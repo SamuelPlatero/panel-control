@@ -261,14 +261,19 @@ if(isset($_SESSION['usuario'])){
             id="checkDefault"
           />
           <label class="form-check-label" for="checkDefault">
-            Remember me
+            Recuérdame
           </label>
         </div>
         <button class="btn btn-primary w-100 py-2" type="submit">
           Entrar
         </button>
-        <p class="mt-5 mb-3 text-body-secondary">&copy; 2017–2026</p>
+        <p class="mt-5 mb-3 text-body-secondary">&copy; Samuel Platero Iranzo – 2026</p>
       </form>
+      <?php if(isset($_SESSION['mensaje'])) : ?>
+        <div class="alert theme-danger" role="alert">
+          <?=  $_SESSION['mensaje'] ?>
+        </div>
+      <?php endif; ?>
     </main>
     <script
       src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"

@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-md fixed-top bg-dark" data-bs-theme="dark">
+<nav class="navbar navbar-expand-md fixed-top bg-body-tertiary">
       <div class="container-fluid">
         <a class="navbar-brand" href="principal.php">Samuel Platero Iranzo</a>
         <button
@@ -15,13 +15,16 @@
         <div class="collapse navbar-collapse" id="navbarCollapse">
           <ul class="navbar-nav me-auto mb-2 mb-md-0">
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="principal.php">Inicio</a>
+              <a class="nav-link<?=  $vista=='principal' ? ' active' : '' ?>" aria-current="page" href="principal.php">Inicio</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="mensajes.php">Mensajes</a>
+              <a class="nav-link <?=  $vista=='mensajes' ? ' active' : '' ?>" aria-current="page" href="mensajes.php">Mensajes</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="perfil.php">Perfil</a>
+              <a class="nav-link <?=  $vista=='perfil' ? ' active' : '' ?>" aria-current="page" href="perfil.php">Perfil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link <?=  $vista=='usuarios' ? ' active' : '' ?>" aria-current="page" href="usuarios.php">Usuarios</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="logout.php">Salir</a>
